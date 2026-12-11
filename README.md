@@ -16,7 +16,7 @@ A from-scratch Python library that prices European options with **three independ
 | **Greeks validated** | Closed-form Δ, Γ, ν, Θ, ρ match finite differences to 1e-4 and satisfy the Black-Scholes PDE to 1e-10 |
 | **Real-market smile** | SPY on 11/12/2026: ATM vol ≈ 19%, 90–110% skew of **14.2 pts at 1M** flattening to 7.6 pts at 6M |
 | **Implied forward** | Extracting the forward from put-call parity removes a 1.5 pt put/call discontinuity in the smile |
-| **Tested** | 260+ automated tests (`pytest`) |
+| **Tested** | 266 automated tests (`pytest`) |
 
 ---
 
